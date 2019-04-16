@@ -33,17 +33,17 @@ bin/mpcmf apps/processHandler/console.php processHandler:processHandlerAdmin
 
 <img src="https://github.com/mpcmf/processManager/blob/master/htdocs/static/images/docs/process_edit.png" >
 
-* `name` - имя процесса
-* `description` - описание
-* `state` - статус процесса
-* `mode` - режим запуска процесса `one_run` или `repeatable`
-* `command` - команда для запуска
-* `work_dir` - из какой директории запустить процесс
-* `tags` - теги процесса
-* `std_out` - массив ресурсов для записи stdout процесса. В формате `protocol://path`
-* `std_error` - массив ресурсов для записи stdout процесса. В формате `protocol://path`
+* `name` - имя процесса (обязателен)
+* `description` - описание (не обязателен)
+* `state` - статус процесса (обязателен)
+* `mode` - режим запуска процесса `one_run` или `repeatable` (обязателен)
+* `command` - команда для запуска (обязателен)
+* `work_dir` - из какой директории запустить процесс (обязателен)
+* `tags` - теги процесса (не обязателен)
+* `std_out` - массив ресурсов для записи stdout процесса. В формате `protocol://path` (не обязателен)
+* `std_error` - массив ресурсов для записи stdout процесса. В формате `protocol://path` (не обязателен)
 
-Заполните все поля и нажмите **F6** для того чтобы сохранить новый процесс.
+Заполните обязательные поля и нажмите **F6** для того чтобы сохранить новый процесс.
 
 Чтобы запустить процесс нажмите **F7**
 
