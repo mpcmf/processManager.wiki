@@ -7,7 +7,9 @@ bin/mpcmf apps/processHandler/console.php processHandler:processHandlerAdmin
 
 <br/>
 <br/>
+
 Элементы меню можно отфильтровать, для этого просто начните вводить часть имени сервера.
+
 
 <img src="https://github.com/mpcmf/processManager/blob/master/htdocs/static/images/docs/servers_list_filtered.png" >
 
