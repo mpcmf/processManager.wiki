@@ -23,3 +23,21 @@ bin/mpcmf apps/processHandler/console.php processHandler:processHandlerAdmin
 По нажатию **Enter** будет показан список процессов выделенных серверов. Если нет ни одного выделенного, то будет показан список процессов сервера находящегося под курсором.
 
 <img src="https://github.com/mpcmf/processManager/blob/master/htdocs/static/images/docs/process_list.png" >
+
+<br/>
+<br/>
+
+Для того чтобы добавить новый процесс нажмите клавишу **insert**
+
+<img src="https://github.com/mpcmf/processManager/blob/master/htdocs/static/images/docs/process_edit.png" >
+
+* `name` - имя процесса
+* `description` - описание
+* `state` - статус процесса
+* `mode` - режим запуска процесса `one_run` или `repeatable`
+* `command` - команда для запуска
+* `work_dir` - из какой директории запустить процесс
+* `tags` - теги процесса
+* `std_out` - массив ресурсов для записи stdout процесса. В формате `protocol://path`
+* `std_error` - массив ресурсов для записи stdout процесса. В формате `protocol://path`
+
