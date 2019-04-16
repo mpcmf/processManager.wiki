@@ -27,6 +27,8 @@ bin/mpcmf apps/processHandler/console.php processHandler:processHandlerAdmin
 <br/>
 <br/>
 
+## Добавление и запуск новых процессов
+
 Для того чтобы добавить новый процесс нажмите клавишу **insert**
 
 <img src="https://github.com/mpcmf/processManager/blob/master/htdocs/static/images/docs/process_edit.png" >
@@ -41,3 +43,10 @@ bin/mpcmf apps/processHandler/console.php processHandler:processHandlerAdmin
 * `std_out` - массив ресурсов для записи stdout процесса. В формате `protocol://path`
 * `std_error` - массив ресурсов для записи stdout процесса. В формате `protocol://path`
 
+Заполните все поля и нажмите **F6** для того чтобы сохранить новый процесс.
+
+Чтобы запустить процесс нажмите **F7**
+
+<img src="https://github.com/mpcmf/processManager/blob/master/htdocs/static/images/docs/process_run.png" >
+
+перезапустить - **F8**, остановить - **F9**
